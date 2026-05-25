@@ -2,3 +2,5 @@
 Jenkinsfile text eol=lf
 *.yml text eol=lf
 *.yaml text eol=lf
+/ai/nursing_ai/app/services/handover/data/khna_guidelines/욕창간호(2022년[[:space:]]개정).pdf filter=lfs diff=lfs merge=lfs -text
+/ai/nursing_ai/app/services/handover/data/khna_guidelines/정맥성[[:space:]]하지궤양[[:space:]]간호.pdf filter=lfs diff=lfs merge=lfs -text
