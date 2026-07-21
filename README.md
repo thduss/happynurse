@@ -284,15 +284,15 @@ HappyNurse는 다음 문제를 해결하고자 합니다.
 <table align="center">
     <tr>
         <td width="33%" align="center">
-            <img src="./image/members/uniform/김가민.png" width="160" height="213" />
+            <img src="./image/members/김가민.png" width="160" height="213" />
             <br/> 김가민 (Leader) <br/>(Infra & AI)
         </td>
         <td width="33%" align="center">
-            <img src="./image/members/uniform/김소연.png" width="160" height="213" />
+            <img src="./image/members/김소연.png" width="160" height="213" />
             <br/> 김소연 <br/>(Backend & Database)
         </td>
         <td width="33%" align="center">
-            <img src="./image/members/uniform/문현지.png" width="160" height="213" />
+            <img src="./image/members/문현지.png" width="160" height="213" />
             <br/> 문현지 <br/>(Frontend & Design)
         </td>
     </tr>
@@ -327,15 +327,15 @@ HappyNurse는 다음 문제를 해결하고자 합니다.
     </tr>
     <tr>
         <td width="33%" align="center">
-            <img src="./image/members/uniform/박승찬.png" width="160" height="213" />
+            <img src="./image/members/박승찬.png" width="160" height="213" />
             <br/> 박승찬 <br/>(Backend & AI)
         </td>
         <td width="33%" align="center">
-            <img src="./image/members/uniform/이승연.png" width="160" height="213" />
+            <img src="./image/members/이승연.png" width="160" height="213" />
             <br/> 이승연 <br/>(Backend & Design)
         </td>
         <td width="33%" align="center">
-            <img src="./image/members/uniform/최현웅.png" width="160" height="213" />
+            <img src="./image/members/최현웅.png" width="160" height="213" />
             <br/> 최현웅 <br/>(Frontend & AI)
         </td>
     </tr>
